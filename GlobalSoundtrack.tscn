@@ -1,0 +1,6 @@
+[gd_scene format=3 uid="uid://cdmflnwcsg43p"]
+
+[ext_resource type="Script" uid="uid://b3krmxng73rtc" path="res://addons/GlobalSoundtrack/GlobalSoundtrack.gd" id="1_fh2x7"]
+
+[node name="GlobalSoundtrack" type="AudioStreamPlayer" unique_id=1219913773]
+script = ExtResource("1_fh2x7")
